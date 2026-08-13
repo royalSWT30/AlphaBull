@@ -27,9 +27,8 @@ skills/
 └── s2-2-stock-screening/      子 skill 2.2：标的初筛（SKILL.md + scripts/ + tests/ + examples/）
 tools/
 ├── common/                    共享库（result_package 标准结果包 / pool_schema 契约 / westock_client）
-├── scripts/                   编排脚本（run_21 / e2e_22 / e2e_s2_report / e2e_21_validation）
-├── outputs/                   运行产物落盘处（含 08-13 示例产物）
 └── <tool_id>/                 8 个工具，每个 = TOOL.yaml + src/ + models/ + tests/ + README.md
+scripts/                       编排脚本（run_21 / e2e_22 / e2e_s2_report / e2e_21_validation）
 ```
 
 ### 工具清单（8 个）
@@ -57,7 +56,7 @@ tools/
 
 ## 4. 安装部署
 
-**保持 `skills/` 与 `tools/` 同级**（skill 内部脚本与编排脚本按相对路径引用，勿打散）：
+**保持 `skills/`、`tools/`、`scripts/` 同级**（skill 内部脚本与编排脚本按相对路径引用，勿打散）：
 
 ```bash
 # 1) Skill 包 → 用户级 skills 目录
@@ -73,16 +72,16 @@ cp -R tools  <你的项目根目录>/tools
 
 ```bash
 # ① 2.1 市场概览（产出概览卡 + 准入结论 + 结构化 overview JSON）
-python tools/scripts/run_21_market_overview.py
+python scripts/run_21_market_overview.py
 
 # ② 2.2 标的初筛（默认以银行行业池演示；industry/insurance_cost 在脚本顶部可配）
-python tools/scripts/e2e_22_validation.py
+python scripts/e2e_22_validation.py
 
 # ③ S2 完整链路（真实编排：run21 → 筛选指引 → run22 → 配置建议 → 4 章报告）
-python tools/scripts/e2e_s2_report.py
+python scripts/e2e_s2_report.py
 ```
 
-产物统一落盘 `tools/outputs/`：`2.1-市场概览-<行业>-<日期>.md`、`2.1-overview-<日期>.json`、`2.2-候选池-<行业>-<日期>.md`、`2.2-result-<行业>-<日期>.json`、`S2-行业配置建议报告-<行业>-<日期>.md`。
+产物由脚本现场生成于当前工作目录：`2.1-市场概览-<行业>-<日期>.md`、`2.1-overview-<日期>.json`、`2.2-候选池-<行业>-<日期>.md`、`2.2-result-<行业>-<日期>.json`、`S2-行业配置建议报告-<行业>-<日期>.md`。
 
 > 2.1 的板块定位是**人机交互**步骤（候选板块/相关板块/指数成分近似/其他需人工确认）；编排脚本内固化行业关键词以便自动化演示。
 
@@ -114,4 +113,4 @@ cd skills && python -m pytest s2-2-stock-screening/scripts/tests/ -q
 - 报告解释层（第二章指标解读 / 第四章风险论证）来自 memo-builder 内置知识库，按文本最先出现的指标名匹配；新增指标需同步扩充 `_METRIC_EXPLAINER` / `_RISK_TRACKER`。
 
 ---
-*本工作流为 AlphaBull 仓库 equity-agent 部分；运行示例见 `tools/outputs/`（银行 08-13 全链路产物）。*
+*本工作流为 AlphaBull 仓库 equity-agent 部分；运行产物示例见 `tools/` 各工具 tests 与 `skills/` 内 examples（银行 08-13 全链路样例）。*

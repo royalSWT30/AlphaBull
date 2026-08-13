@@ -163,7 +163,7 @@ memo-builder 按 4 章论证链组装（详见 memo-builder SKILL/TOOL.yaml 契�
 - `s2-2-stock-screening` = **独立个体·标的初筛**（Step 3 调用，输入含 transmission_brief，产出 pool）
 - `memo-builder` = **报告组装**（Step 4b 调用，按目的组装 4 章报告）
 - `chart-render` / `export-pptx` = 可选输出工具（暂不默认调用）
-- **子 skill 内部的人机交互节点**（2.1 Step 1 板块定位、2.2 Step 1 参数确认）由子 skill 触发，父层不越权；父层只在 Step 0 / Step 2a（有条件放行时）与用户交互。
+- **子 skill 内部的人机交互节点**（2.1 Step 1 板块定位、2.2 Step 1 参数确认）由子 skill 触发，父层不越权；父层只在 Step 0 / Step 2a（有条件通过时）与用户交互。
 
 ## 信息提取契约（transmission_brief 字段）
 

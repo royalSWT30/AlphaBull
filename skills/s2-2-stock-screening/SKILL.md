@@ -178,7 +178,7 @@ description: 标的初筛——保险资管权益「行业全景」的第二子�
 | 财务缺口 | financial-metrics 空 | ① 公开检索财报摘要 → ② 该检查项按"不通过"处理（从严） | 标注"非结构化" |
 | 负面信息缺口 | 无明确负面/正面证据 | 只对存疑标的检索；无证据视为通过，不扩大检索范围 | 标注"未发现负面" |
 
-- **初检纪律**：股息覆盖率、股息支付持续性两项为硬指标，必须来自结构化数据；无法取得时该标的**降级剔除或标注"待人工验证"**，不放行。
+- **初检纪律**：股息覆盖率、股息支付持续性两项为硬指标，必须来自结构化数据；无法取得时该标的**降级剔除或标注"待人工验证"**，不通过。
 
 ## 工具/脚本白名单（allowed_tools + 内置脚本）
 
@@ -197,7 +197,7 @@ description: 标的初筛——保险资管权益「行业全景」的第二子�
 | `search-external` | Step 4 负面排除降级出口：检索契约 → 强制 title/url/date，缺来源剔除（**防编造**；与 2.1 共用） | `{"query":"...","max_results":5}` | ✅ 已建 |
 | `chart-render` | Step 7 候选池可视化：股息率对比/散点/池统计 3 张 PNG（PingFang SC 中文字体，品牌深蓝金配色）——**不再默认执行**，由 S2 父层决定是否绘图 | `{"rows":[...],"rejected":[...],"sector_name":"银行","chart_types":["dividend_bar","div_roe_scatter","pool_stats"]}` | ✅ 已建（可选，父层决定） |
 | `export-pptx` | 可选：候选池汇报 PPTX（封面/范式概览/TopN 表/图表/剔除留痕/风险提示，深蓝 1F3864 + 金 BF9000，涨红跌绿）——**仅用户显式要求时调用** | `{"rows":[...],"rejected":[...],"charts":[...],"sector_name":"银行","insurance_cost":1.4}` | ✅ 已建（可选，默认不调用） |
-| `memo-builder` | 由 S2 父工作流 Step 4b 调用：overview+transmission_brief+pool+rejected+allocation_advice → 行业配置建议报告 md（4 章论证链；拦截场景自动降级「不建议配置」结论） | `{"sector_name":"银行","date":"...","overview":{...},"transmission_brief":{...},"pool":[...],"rejected":[...],"allocation_advice":{...}}` | ✅ 已建（父层调用，本子 skill 不直接调用） |
+| `memo-builder` | 由 S2 父工作流 Step 4b 调用：overview+transmission_brief+pool+rejected+allocation_advice → 行业配置建议报告 md（4 章论证链；配置准入不通过场景自动降级「不建议配置」结论） | `{"sector_name":"银行","date":"...","overview":{...},"transmission_brief":{...},"pool":[...],"rejected":[...],"allocation_advice":{...}}` | ✅ 已建（父层调用，本子 skill 不直接调用） |
 
 ### 内置脚本（skill 专属阶段逻辑 / 跨 skill 同款副本，Bash 执行，不注册为 tool）
 

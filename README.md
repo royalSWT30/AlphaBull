@@ -14,16 +14,17 @@ flowchart LR
 |---|---|
 | `data_service/` | **投研数据证据层**（FastAPI）：AKShare/WeStock 多源适配、数据包标准化、质量校验、不可变快照、统一 API / Python Client。版本 0.3.0，详见其自带 README |
 | `skills/` | **S2 行业配置工作流** Skill 包：父层 `s2-industry-panorama` + 子 skill `s2-1-market-overview`（市场概览/配置准入）+ `s2-2-stock-screening`（标的初筛/深度验证） |
-| `tools/` | 工作流工具集：8 个工具（行情/保险口径指标/外部检索/分红/财务/图表/PPT/报告组装）+ 共享库 + 编排脚本 |
+| `tools/` | 工作流工具集：8 个工具（行情/保险口径指标/外部检索/分红/财务/图表/PPT/报告组装）+ 共享库 |
+| `scripts/` | 编排脚本：run_21（2.1）/ e2e_22（2.2）/ e2e_s2_report（S2 完整链路）/ e2e_21 |
 | `docs/equity-agent/` | equity-agent 交付说明（依赖/安装/运行/测试/口径/限制） |
 
 ## 快速开始
 
 - **equity-agent（行业配置工作流）**：安装与三步运行见 [`docs/equity-agent/README.md`](docs/equity-agent/README.md)
   ```bash
-  python tools/scripts/run_21_market_overview.py   # ① 2.1 市场概览
-  python tools/scripts/e2e_22_validation.py        # ② 2.2 标的初筛
-  python tools/scripts/e2e_s2_report.py            # ③ S2 完整链路（4 章报告）
+  python scripts/run_21_market_overview.py   # ① 2.1 市场概览
+  python scripts/e2e_22_validation.py        # ② 2.2 标的初筛
+  python scripts/e2e_s2_report.py            # ③ S2 完整链路（4 章报告）
   ```
 - **data_service（数据证据层）**：安装、同步与 API 使用见 [`data_service/README.md`](data_service/README.md)
 
