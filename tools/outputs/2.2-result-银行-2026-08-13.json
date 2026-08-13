@@ -1,0 +1,910 @@
+{
+  "sector_name": "银行",
+  "sector_code": "pt01801780",
+  "date": "2026-08-13",
+  "insurance_cost": 1.481,
+  "pool": [
+    {
+      "rank": 1,
+      "code": "600036",
+      "name": "招商银行",
+      "tier": "standard",
+      "price": 38.67,
+      "pe_ttm": 6.47,
+      "pb_ratio": 0.88,
+      "dividend_ratio_ttm": 5.21,
+      "market_cap": 9752.51,
+      "amount": 10.5,
+      "dividend_coverage": 3.52,
+      "dividend_years": 5,
+      "roe_ttm_pct": 11.76,
+      "central_ssoe": true,
+      "path": "行业池",
+      "score": 87.87,
+      "deep_validation": {
+        "code": "sh600036",
+        "name": "招商银行",
+        "payout_pct": 30.9,
+        "roe_history": [
+          11.76,
+          11.8,
+          11.76,
+          11.52
+        ],
+        "roe_stable": true,
+        "cashflow_cover": 10.34,
+        "equity_ratio_pct": 9.51,
+        "loan_ratio_pct": 53.44,
+        "flags": []
+      }
+    },
+    {
+      "rank": 2,
+      "code": "601998",
+      "name": "中信银行",
+      "tier": "standard",
+      "price": 7.64,
+      "pe_ttm": 5.97,
+      "pb_ratio": 0.58,
+      "dividend_ratio_ttm": 4.99,
+      "market_cap": 4251.29,
+      "amount": 1.75,
+      "dividend_coverage": 3.37,
+      "dividend_years": 5,
+      "roe_ttm_pct": 8.4,
+      "central_ssoe": true,
+      "path": "行业池",
+      "score": 86.19,
+      "deep_validation": {
+        "code": "sh601998",
+        "name": "中信银行",
+        "payout_pct": 26.5,
+        "roe_history": [
+          8.4,
+          8.52,
+          8.52,
+          8.54
+        ],
+        "roe_stable": true,
+        "cashflow_cover": 31.49,
+        "equity_ratio_pct": 8.28,
+        "loan_ratio_pct": 57.44,
+        "flags": []
+      }
+    },
+    {
+      "rank": 3,
+      "code": "601818",
+      "name": "光大银行",
+      "tier": "standard",
+      "price": 3.01,
+      "pe_ttm": 4.7,
+      "pb_ratio": 0.36,
+      "dividend_ratio_ttm": 6.17,
+      "market_cap": 1778.48,
+      "amount": 2.33,
+      "dividend_coverage": 4.16,
+      "dividend_years": 5,
+      "roe_ttm_pct": 6.58,
+      "central_ssoe": true,
+      "path": "行业池",
+      "score": 84.51,
+      "deep_validation": {
+        "code": "sh601818",
+        "name": "光大银行",
+        "payout_pct": 29.0,
+        "roe_history": [
+          6.58,
+          6.42,
+          6.69,
+          7.04
+        ],
+        "roe_stable": true,
+        "cashflow_cover": 6.37,
+        "equity_ratio_pct": 7.98,
+        "loan_ratio_pct": 55.39,
+        "flags": []
+      }
+    },
+    {
+      "rank": 4,
+      "code": "601166",
+      "name": "兴业银行",
+      "tier": "standard",
+      "price": 18.05,
+      "pe_ttm": 4.93,
+      "pb_ratio": 0.47,
+      "dividend_ratio_ttm": 5.97,
+      "market_cap": 3819.9,
+      "amount": 6.64,
+      "dividend_coverage": 4.03,
+      "dividend_years": 5,
+      "roe_ttm_pct": 8.49,
+      "central_ssoe": false,
+      "path": "行业池",
+      "score": 82.88,
+      "deep_validation": {
+        "code": "sh601166",
+        "name": "兴业银行",
+        "payout_pct": 29.4,
+        "roe_history": [
+          8.49,
+          8.59,
+          8.68,
+          8.77
+        ],
+        "roe_stable": true,
+        "cashflow_cover": 34.15,
+        "equity_ratio_pct": 8.09,
+        "loan_ratio_pct": 53.42,
+        "flags": []
+      }
+    },
+    {
+      "rank": 5,
+      "code": "000001",
+      "name": "平安银行",
+      "tier": "standard",
+      "price": 11.21,
+      "pe_ttm": 5.05,
+      "pb_ratio": 0.48,
+      "dividend_ratio_ttm": 5.32,
+      "market_cap": 2175.4,
+      "amount": 5.66,
+      "dividend_coverage": 3.59,
+      "dividend_years": 5,
+      "roe_ttm_pct": 7.91,
+      "central_ssoe": false,
+      "path": "行业池",
+      "score": 81.78,
+      "deep_validation": {
+        "code": "sz000001",
+        "name": "平安银行",
+        "payout_pct": 21.9,
+        "roe_history": [
+          7.91,
+          7.73,
+          8.33,
+          8.53
+        ],
+        "roe_stable": true,
+        "cashflow_cover": 20.17,
+        "equity_ratio_pct": 9.02,
+        "loan_ratio_pct": 56.24,
+        "flags": []
+      }
+    },
+    {
+      "rank": 6,
+      "code": "600919",
+      "name": "江苏银行",
+      "tier": "standard",
+      "price": 11.62,
+      "pe_ttm": 5.9,
+      "pb_ratio": 0.79,
+      "dividend_ratio_ttm": 4.85,
+      "market_cap": 2132.42,
+      "amount": 3.91,
+      "dividend_coverage": 3.27,
+      "dividend_years": 5,
+      "roe_ttm_pct": 10.26,
+      "central_ssoe": false,
+      "path": "行业池",
+      "score": 80.37,
+      "deep_validation": {
+        "code": "sh600919",
+        "name": "江苏银行",
+        "payout_pct": 25.5,
+        "roe_history": [
+          10.26,
+          10.21,
+          10.2,
+          10.12
+        ],
+        "roe_stable": true,
+        "cashflow_cover": 77.25,
+        "equity_ratio_pct": 6.17,
+        "loan_ratio_pct": 47.16,
+        "flags": []
+      }
+    },
+    {
+      "rank": 7,
+      "code": "601658",
+      "name": "邮储银行",
+      "tier": "bluechip",
+      "price": 4.94,
+      "pe_ttm": 6.75,
+      "pb_ratio": 0.58,
+      "dividend_ratio_ttm": 5.04,
+      "market_cap": 5932.7,
+      "amount": 2.83,
+      "dividend_coverage": 3.41,
+      "dividend_years": 5,
+      "roe_ttm_pct": 7.63,
+      "central_ssoe": true,
+      "path": "行业池",
+      "score": 80.34,
+      "deep_validation": {
+        "code": "sh601658",
+        "name": "邮储银行",
+        "payout_pct": 34.1,
+        "roe_history": [
+          7.63,
+          7.53,
+          7.5,
+          7.63
+        ],
+        "roe_stable": true,
+        "cashflow_cover": 21.53,
+        "equity_ratio_pct": 5.91,
+        "loan_ratio_pct": 50.81,
+        "flags": []
+      }
+    },
+    {
+      "rank": 8,
+      "code": "600015",
+      "name": "华夏银行",
+      "tier": "standard",
+      "price": 6.66,
+      "pe_ttm": 3.91,
+      "pb_ratio": 0.34,
+      "dividend_ratio_ttm": 6.31,
+      "market_cap": 1059.93,
+      "amount": 1.72,
+      "dividend_coverage": 4.26,
+      "dividend_years": 5,
+      "roe_ttm_pct": 6.76,
+      "central_ssoe": true,
+      "path": "行业池",
+      "score": 79.68,
+      "deep_validation": {
+        "code": "sh600015",
+        "name": "华夏银行",
+        "payout_pct": 22.7,
+        "roe_history": [
+          6.76,
+          6.87,
+          7.37,
+          7.3
+        ],
+        "roe_stable": true,
+        "cashflow_cover": -0.62,
+        "equity_ratio_pct": 8.23,
+        "loan_ratio_pct": 55.6,
+        "flags": [
+          "⚠ 经营现金流<分红总额"
+        ]
+      }
+    },
+    {
+      "rank": 9,
+      "code": "601229",
+      "name": "上海银行",
+      "tier": "standard",
+      "price": 9.29,
+      "pe_ttm": 5.45,
+      "pb_ratio": 0.53,
+      "dividend_ratio_ttm": 5.6,
+      "market_cap": 1320.02,
+      "amount": 2.22,
+      "dividend_coverage": 3.78,
+      "dividend_years": 5,
+      "roe_ttm_pct": 9.21,
+      "central_ssoe": false,
+      "path": "行业池",
+      "score": 78.18,
+      "deep_validation": {
+        "code": "sh601229",
+        "name": "上海银行",
+        "payout_pct": 26.8,
+        "roe_history": [
+          9.21,
+          9.44,
+          9.24,
+          9.04
+        ],
+        "roe_stable": true,
+        "cashflow_cover": 11.72,
+        "equity_ratio_pct": 7.78,
+        "loan_ratio_pct": 42.88,
+        "flags": []
+      }
+    },
+    {
+      "rank": 10,
+      "code": "601398",
+      "name": "工商银行",
+      "tier": "bluechip",
+      "price": 7.55,
+      "pe_ttm": 7.25,
+      "pb_ratio": 0.69,
+      "dividend_ratio_ttm": 4.11,
+      "market_cap": 26908.67,
+      "amount": 15.2,
+      "dividend_coverage": 2.78,
+      "dividend_years": 5,
+      "roe_ttm_pct": 8.58,
+      "central_ssoe": true,
+      "path": "行业池",
+      "score": 77.98,
+      "deep_validation": {
+        "code": "sh601398",
+        "name": "工商银行",
+        "payout_pct": 29.3,
+        "roe_history": [
+          8.58,
+          8.68,
+          8.8,
+          8.83
+        ],
+        "roe_stable": true,
+        "cashflow_cover": 21.81,
+        "equity_ratio_pct": 7.76,
+        "loan_ratio_pct": 55.27,
+        "flags": []
+      }
+    },
+    {
+      "rank": 11,
+      "code": "600000",
+      "name": "浦发银行",
+      "tier": "standard",
+      "price": 9.14,
+      "pe_ttm": 5.94,
+      "pb_ratio": 0.4,
+      "dividend_ratio_ttm": 4.6,
+      "market_cap": 3044.15,
+      "amount": 2.48,
+      "dividend_coverage": 3.11,
+      "dividend_years": 5,
+      "roe_ttm_pct": 6.03,
+      "central_ssoe": false,
+      "path": "行业池",
+      "score": 76.52,
+      "deep_validation": {
+        "code": "sh600000",
+        "name": "浦发银行",
+        "payout_pct": 24.9,
+        "roe_history": [
+          6.03,
+          6.12,
+          5.87,
+          6.05
+        ],
+        "roe_stable": false,
+        "cashflow_cover": 53.44,
+        "equity_ratio_pct": 8.09,
+        "loan_ratio_pct": 55.28,
+        "flags": [
+          "⚠ 近4期ROE未持续达标"
+        ]
+      }
+    },
+    {
+      "rank": 12,
+      "code": "601009",
+      "name": "南京银行",
+      "tier": "standard",
+      "price": 11.15,
+      "pe_ttm": 6.18,
+      "pb_ratio": 0.74,
+      "dividend_ratio_ttm": 4.75,
+      "market_cap": 1378.54,
+      "amount": 1.95,
+      "dividend_coverage": 3.21,
+      "dividend_years": 5,
+      "roe_ttm_pct": 10.46,
+      "central_ssoe": false,
+      "path": "行业池",
+      "score": 75.91,
+      "deep_validation": {
+        "code": "sh601009",
+        "name": "南京银行",
+        "payout_pct": 29.0,
+        "roe_history": [
+          10.46,
+          10.57,
+          10.15,
+          10.26
+        ],
+        "roe_stable": true,
+        "cashflow_cover": 22.14,
+        "equity_ratio_pct": 6.65,
+        "loan_ratio_pct": 46.76,
+        "flags": []
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "name": "苏农银行",
+      "code": "sh603323",
+      "reason": "市值 92 亿 < 100 亿；当日成交额 0.56 亿 < 1 亿"
+    },
+    {
+      "name": "交通银行",
+      "code": "sh601328",
+      "reason": "ROE 7.5% < 7.5%（蓝筹档线）"
+    },
+    {
+      "name": "北京银行",
+      "code": "sh601169",
+      "reason": "ROE 5.3% < 6.0%（行业放宽线）"
+    },
+    {
+      "name": "江阴银行",
+      "code": "sz002807",
+      "reason": "当日成交额 0.92 亿 < 1 亿"
+    },
+    {
+      "name": "张家港行",
+      "code": "sz002839",
+      "reason": "当日成交额 0.60 亿 < 1 亿"
+    },
+    {
+      "name": "重庆银行",
+      "code": "sh601963",
+      "reason": "当日成交额 0.43 亿 < 1 亿"
+    },
+    {
+      "name": "瑞丰银行",
+      "code": "sh601528",
+      "reason": "市值 95 亿 < 100 亿；当日成交额 0.40 亿 < 1 亿"
+    },
+    {
+      "name": "兰州银行",
+      "code": "sz001227",
+      "reason": "当日成交额 0.68 亿 < 1 亿；ROE 5.1% < 6.0%（行业放宽线）"
+    },
+    {
+      "name": "无锡银行",
+      "code": "sh600908",
+      "reason": "当日成交额 0.35 亿 < 1 亿"
+    },
+    {
+      "name": "宁波银行",
+      "code": "sz002142",
+      "reason": "有效股息率 3.73% < 4.0%"
+    },
+    {
+      "name": "民生银行",
+      "code": "sh600016",
+      "reason": "ROE 4.2% < 6.0%（行业放宽线）"
+    },
+    {
+      "name": "郑州银行",
+      "code": "sz002936",
+      "reason": "有效股息率 0.23% < 4.0%；当日成交额 0.81 亿 < 1 亿；股息覆盖率 0.15x < 1.5x（股息 0.23% / 成本 1.481%）；ROE 3.5% < 6.0%（行业放宽线）"
+    },
+    {
+      "name": "成都银行",
+      "code": "sh601838",
+      "reason": "当日成交额 0.92 亿 < 1 亿"
+    },
+    {
+      "name": "紫金银行",
+      "code": "sh601860",
+      "reason": "有效股息率 3.94% < 4.0%；市值 93 亿 < 100 亿；当日成交额 0.65 亿 < 1 亿"
+    },
+    {
+      "name": "青岛银行",
+      "code": "sz002948",
+      "reason": "有效股息率 3.17% < 4.0%；当日成交额 0.72 亿 < 1 亿"
+    },
+    {
+      "name": "西安银行",
+      "code": "sh600928",
+      "reason": "有效股息率 3.46% < 4.0%；当日成交额 0.33 亿 < 1 亿"
+    },
+    {
+      "name": "长沙银行",
+      "code": "sh601577",
+      "reason": "当日成交额 0.50 亿 < 1 亿"
+    },
+    {
+      "name": "厦门银行",
+      "code": "sh601187",
+      "reason": "有效股息率 3.83% < 4.0%；当日成交额 0.64 亿 < 1 亿"
+    }
+  ],
+  "deep_validation": {
+    "sh601818": {
+      "code": "sh601818",
+      "name": "光大银行",
+      "payout_pct": 29.0,
+      "roe_history": [
+        6.58,
+        6.42,
+        6.69,
+        7.04
+      ],
+      "roe_stable": true,
+      "cashflow_cover": 6.37,
+      "equity_ratio_pct": 7.98,
+      "loan_ratio_pct": 55.39,
+      "flags": []
+    },
+    "sh600926": {
+      "code": "sh600926",
+      "name": "杭州银行",
+      "payout_pct": 19.0,
+      "roe_history": [
+        11.55,
+        11.66,
+        11.66,
+        11.62
+      ],
+      "roe_stable": true,
+      "cashflow_cover": 20.1,
+      "equity_ratio_pct": 6.98,
+      "loan_ratio_pct": 45.67,
+      "flags": []
+    },
+    "sz002966": {
+      "code": "sz002966",
+      "name": "苏州银行",
+      "payout_pct": 28.6,
+      "roe_history": [
+        8.72,
+        8.76,
+        9.07,
+        8.96
+      ],
+      "roe_stable": true,
+      "cashflow_cover": 23.91,
+      "equity_ratio_pct": 7.31,
+      "loan_ratio_pct": 46.56,
+      "flags": []
+    },
+    "sh600000": {
+      "code": "sh600000",
+      "name": "浦发银行",
+      "payout_pct": 24.9,
+      "roe_history": [
+        6.03,
+        6.12,
+        5.87,
+        6.05
+      ],
+      "roe_stable": false,
+      "cashflow_cover": 53.44,
+      "equity_ratio_pct": 8.09,
+      "loan_ratio_pct": 55.28,
+      "flags": [
+        "⚠ 近4期ROE未持续达标"
+      ]
+    },
+    "sh601166": {
+      "code": "sh601166",
+      "name": "兴业银行",
+      "payout_pct": 29.4,
+      "roe_history": [
+        8.49,
+        8.59,
+        8.68,
+        8.77
+      ],
+      "roe_stable": true,
+      "cashflow_cover": 34.15,
+      "equity_ratio_pct": 8.09,
+      "loan_ratio_pct": 53.42,
+      "flags": []
+    },
+    "sh601128": {
+      "code": "sh601128",
+      "name": "常熟银行",
+      "payout_pct": 18.6,
+      "roe_history": [
+        13.25,
+        13.45,
+        13.77,
+        13.55
+      ],
+      "roe_stable": true,
+      "cashflow_cover": -0.7,
+      "equity_ratio_pct": 7.81,
+      "loan_ratio_pct": 62.44,
+      "flags": [
+        "⚠ 经营现金流<分红总额"
+      ]
+    },
+    "sh601939": {
+      "code": "sh601939",
+      "name": "建设银行",
+      "payout_pct": 29.7,
+      "roe_history": [
+        9.12,
+        9.25,
+        9.28,
+        9.35
+      ],
+      "roe_stable": true,
+      "cashflow_cover": 19.4,
+      "equity_ratio_pct": 7.95,
+      "loan_ratio_pct": 59.54,
+      "flags": []
+    },
+    "sh600015": {
+      "code": "sh600015",
+      "name": "华夏银行",
+      "payout_pct": 22.7,
+      "roe_history": [
+        6.76,
+        6.87,
+        7.37,
+        7.3
+      ],
+      "roe_stable": true,
+      "cashflow_cover": -0.62,
+      "equity_ratio_pct": 8.23,
+      "loan_ratio_pct": 55.6,
+      "flags": [
+        "⚠ 经营现金流<分红总额"
+      ]
+    },
+    "sh601916": {
+      "code": "sh601916",
+      "name": "浙商银行",
+      "payout_pct": 28.1,
+      "roe_history": [
+        6.22,
+        6.37,
+        6.89,
+        7.42
+      ],
+      "roe_stable": true,
+      "cashflow_cover": 25.03,
+      "equity_ratio_pct": 5.62,
+      "loan_ratio_pct": 53.11,
+      "flags": []
+    },
+    "sh601398": {
+      "code": "sh601398",
+      "name": "工商银行",
+      "payout_pct": 29.3,
+      "roe_history": [
+        8.58,
+        8.68,
+        8.8,
+        8.83
+      ],
+      "roe_stable": true,
+      "cashflow_cover": 21.81,
+      "equity_ratio_pct": 7.76,
+      "loan_ratio_pct": 55.27,
+      "flags": []
+    },
+    "sh601009": {
+      "code": "sh601009",
+      "name": "南京银行",
+      "payout_pct": 29.0,
+      "roe_history": [
+        10.46,
+        10.57,
+        10.15,
+        10.26
+      ],
+      "roe_stable": true,
+      "cashflow_cover": 22.14,
+      "equity_ratio_pct": 6.65,
+      "loan_ratio_pct": 46.76,
+      "flags": []
+    },
+    "sh601288": {
+      "code": "sh601288",
+      "name": "农业银行",
+      "payout_pct": 27.4,
+      "roe_history": [
+        8.93,
+        8.99,
+        9.11,
+        9.09
+      ],
+      "roe_stable": true,
+      "cashflow_cover": 50.43,
+      "equity_ratio_pct": 6.46,
+      "loan_ratio_pct": 53.84,
+      "flags": []
+    },
+    "sh600036": {
+      "code": "sh600036",
+      "name": "招商银行",
+      "payout_pct": 30.9,
+      "roe_history": [
+        11.76,
+        11.8,
+        11.76,
+        11.52
+      ],
+      "roe_stable": true,
+      "cashflow_cover": 10.34,
+      "equity_ratio_pct": 9.51,
+      "loan_ratio_pct": 53.44,
+      "flags": []
+    },
+    "sh601229": {
+      "code": "sh601229",
+      "name": "上海银行",
+      "payout_pct": 26.8,
+      "roe_history": [
+        9.21,
+        9.44,
+        9.24,
+        9.04
+      ],
+      "roe_stable": true,
+      "cashflow_cover": 11.72,
+      "equity_ratio_pct": 7.78,
+      "loan_ratio_pct": 42.88,
+      "flags": []
+    },
+    "sh600919": {
+      "code": "sh600919",
+      "name": "江苏银行",
+      "payout_pct": 25.5,
+      "roe_history": [
+        10.26,
+        10.21,
+        10.2,
+        10.12
+      ],
+      "roe_stable": true,
+      "cashflow_cover": 77.25,
+      "equity_ratio_pct": 6.17,
+      "loan_ratio_pct": 47.16,
+      "flags": []
+    },
+    "sz000001": {
+      "code": "sz000001",
+      "name": "平安银行",
+      "payout_pct": 21.9,
+      "roe_history": [
+        7.91,
+        7.73,
+        8.33,
+        8.53
+      ],
+      "roe_stable": true,
+      "cashflow_cover": 20.17,
+      "equity_ratio_pct": 9.02,
+      "loan_ratio_pct": 56.24,
+      "flags": []
+    },
+    "sh601998": {
+      "code": "sh601998",
+      "name": "中信银行",
+      "payout_pct": 26.5,
+      "roe_history": [
+        8.4,
+        8.52,
+        8.52,
+        8.54
+      ],
+      "roe_stable": true,
+      "cashflow_cover": 31.49,
+      "equity_ratio_pct": 8.28,
+      "loan_ratio_pct": 57.44,
+      "flags": []
+    },
+    "sz002958": {
+      "code": "sz002958",
+      "name": "青农商行",
+      "payout_pct": 15.2,
+      "roe_history": [
+        7.21,
+        6.94,
+        6.3,
+        7.1
+      ],
+      "roe_stable": true,
+      "cashflow_cover": -55.76,
+      "equity_ratio_pct": 8.71,
+      "loan_ratio_pct": 53.9,
+      "flags": [
+        "⚠ 经营现金流<分红总额"
+      ]
+    },
+    "sh601665": {
+      "code": "sh601665",
+      "name": "齐鲁银行",
+      "payout_pct": 26.8,
+      "roe_history": [
+        11.23,
+        10.68,
+        10.47,
+        10.68
+      ],
+      "roe_stable": true,
+      "cashflow_cover": 28.42,
+      "equity_ratio_pct": 6.26,
+      "loan_ratio_pct": 47.62,
+      "flags": []
+    },
+    "sh601825": {
+      "code": "sh601825",
+      "name": "沪农商行",
+      "payout_pct": 33.6,
+      "roe_history": [
+        9.37,
+        9.63,
+        9.82,
+        9.72
+      ],
+      "roe_stable": true,
+      "cashflow_cover": -5.28,
+      "equity_ratio_pct": 8.09,
+      "loan_ratio_pct": 48.08,
+      "flags": [
+        "⚠ 经营现金流<分红总额"
+      ]
+    },
+    "sh601658": {
+      "code": "sh601658",
+      "name": "邮储银行",
+      "payout_pct": 34.1,
+      "roe_history": [
+        7.63,
+        7.53,
+        7.5,
+        7.63
+      ],
+      "roe_stable": true,
+      "cashflow_cover": 21.53,
+      "equity_ratio_pct": 5.91,
+      "loan_ratio_pct": 50.81,
+      "flags": []
+    },
+    "sh601997": {
+      "code": "sh601997",
+      "name": "贵阳银行",
+      "payout_pct": 20.6,
+      "roe_history": [
+        7.44,
+        7.57,
+        7.49,
+        7.38
+      ],
+      "roe_stable": true,
+      "cashflow_cover": -6.37,
+      "equity_ratio_pct": 9.26,
+      "loan_ratio_pct": 45.02,
+      "flags": [
+        "⚠ 经营现金流<分红总额"
+      ]
+    },
+    "sh601988": {
+      "code": "sh601988",
+      "name": "中国银行",
+      "payout_pct": 30.5,
+      "roe_history": [
+        7.9,
+        7.93,
+        7.75,
+        7.93
+      ],
+      "roe_stable": true,
+      "cashflow_cover": 14.05,
+      "equity_ratio_pct": 7.84,
+      "loan_ratio_pct": 60.23,
+      "flags": []
+    },
+    "sh601077": {
+      "code": "sh601077",
+      "name": "渝农商行",
+      "payout_pct": 26.4,
+      "roe_history": [
+        8.68,
+        8.84,
+        8.65,
+        8.66
+      ],
+      "roe_stable": true,
+      "cashflow_cover": 19.65,
+      "equity_ratio_pct": 8.04,
+      "loan_ratio_pct": 45.17,
+      "flags": []
+    }
+  }
+}

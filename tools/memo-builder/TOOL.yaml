@@ -1,0 +1,47 @@
+name: memo-builder
+description: 行业配置建议报告组装——把 2.1 概览 + 父层筛选指引(transmission_brief) + 2.2 候选池 + 父层配置建议(allocation_advice) 合成一份按目的组织的完整报告。S2 父层编排的统一交付终点，回答「审视一个行业 → 给出选股配置建议」。4 章论证链：结论先行 / 行业判断(含传导衔接) / 选股方案(先规则后标的) / 配置建议与风险跟踪。纯本地组装（LOCAL_CALC），配置准入不通过时自动降级为「不建议配置」结论。
+version: 2.0.0
+timeout_ms: 15000
+permission_scope:
+  - local
+network_policy:
+  mode: deny_by_default
+evidence_policy:
+  required: true
+parameters:
+  - name: sector_name
+    type: string
+    required: true
+    description: 行业名（如 银行）
+  - name: date
+    type: string
+    required: true
+    description: 生成日期 YYYY-MM-DD
+  - name: insurance_cost
+    type: number
+    required: false
+    description: 保险资金成本（%）
+  - name: overview
+    type: object
+    required: true
+    description: 2.1 概览结构化摘要（OverviewInput：gate_signal/gate_reason/weighted_dividend_yield/break_net_ratio/dividend_coverage/coverage_level/overview_points/risks 等）
+  - name: transmission_brief
+    type: object
+    required: false
+    description: 父层提取的筛选指引（TransmissionBrief：div_yield_floor/pb_policy/roe_floor/strictness/exclusion_hints/rules[RuleItem:rule/threshold/source/rationale]）
+  - name: pool
+    type: array
+    required: false
+    description: 候选池 Top N（PoolRow，与 chart-render/export-pptx 同一共享契约）
+  - name: rejected
+    type: array
+    required: false
+    description: 被剔除标的（RejectedRow：name/code/reason，仅汇总不渲染明细）
+  - name: allocation_advice
+    type: object
+    required: false
+    description: 父层生成的配置建议（AllocationAdvice：layering/position_cap/rebalance_trigger/advice_points）
+  - name: output_dir
+    type: string
+    required: false
+    description: 输出目录（默认 tools/outputs/）

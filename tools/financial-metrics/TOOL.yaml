@@ -1,0 +1,26 @@
+tool_id: financial-metrics
+version: 1.0.0
+name: 财务指标查询
+description: 财务指标查询：ROE(TTM)/资产负债率/经营现金流(TTM)/EPS，三张报表合并（利润表+资产负债表+现金流量表）；金额单位元，负债率不按行业判定由调用方判断。
+executor_type: python
+entrypoint: src.financial_metrics:FinancialMetricsTool
+input_schema: FinancialMetricsQuery
+output_schema: FinancialMetricsResult
+permission_scope:
+  - data:market:read
+network_policy:
+  mode: deny_by_default
+  allow:
+    - westock
+timeout_ms: 30000
+retry:
+  max_attempts: 1
+cache_policy:
+  enabled: false
+evidence_policy:
+  required: true
+  source_id: WESTOCK_DATA
+audit_level: standard
+status: active
+maintainer: equity-agent
+data_freshness: realtime

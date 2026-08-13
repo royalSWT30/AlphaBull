@@ -1,0 +1,25 @@
+tool_id: chart-render
+version: 1.0.0
+name: 候选池可视化渲染
+description: 把候选池结构化数据（PoolRow，与候选池表口径一致）渲染为多张 PNG 图表：有效股息率对比条形图、股息率×ROE 散点气泡图、池统计图（通过/剔除构成与剔除原因）。中文字体自动注册（macOS），输出供 export-pptx 嵌入与人工复核。纯本地计算。
+executor_type: python
+entrypoint: src.chart_render:ChartRenderTool
+input_schema: ChartQuery
+output_schema: ChartResult
+permission_scope:
+  - compute:local
+  - fs:write:outputs
+network_policy:
+  mode: deny_by_default
+timeout_ms: 30000
+retry:
+  max_attempts: 1
+cache_policy:
+  enabled: false
+evidence_policy:
+  required: true
+  source_id: LOCAL_CALC
+audit_level: standard
+status: active
+maintainer: equity-agent
+data_freshness: n/a

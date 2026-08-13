@@ -1,0 +1,26 @@
+tool_id: quote-batch
+version: 1.0.0
+name: 批量行情查询
+description: 批量查询行情（PE/PB/股息率TTM/总市值/成交额/涨跌幅），自动分批≤10只/次；字段为 quote 侧 snake_case 口径。
+executor_type: python
+entrypoint: src.quote_batch:QuoteBatchTool
+input_schema: QuoteBatchQuery
+output_schema: QuoteBatchResult
+permission_scope:
+  - data:market:read
+network_policy:
+  mode: deny_by_default
+  allow:
+    - westock
+timeout_ms: 30000
+retry:
+  max_attempts: 1
+cache_policy:
+  enabled: false
+evidence_policy:
+  required: true
+  source_id: WESTOCK_DATA
+audit_level: standard
+status: active
+maintainer: equity-agent
+data_freshness: realtime

@@ -1,0 +1,26 @@
+tool_id: dividend-history
+version: 1.0.0
+name: 历史分红查询
+description: 近 N 年分红记录（每股派现/分红总额/方案）、分红年数统计、年均每股分红（供 5 年平均股息率口径）与可持续判定（防高股息陷阱）；股息支付持续性检查。
+executor_type: python
+entrypoint: src.dividend_history:DividendHistoryTool
+input_schema: DividendHistoryQuery
+output_schema: DividendHistoryResult
+permission_scope:
+  - data:market:read
+network_policy:
+  mode: deny_by_default
+  allow:
+    - westock
+timeout_ms: 30000
+retry:
+  max_attempts: 1
+cache_policy:
+  enabled: false
+evidence_policy:
+  required: true
+  source_id: WESTOCK_DATA
+audit_level: standard
+status: active
+maintainer: equity-agent
+data_freshness: realtime

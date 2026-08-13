@@ -1,0 +1,26 @@
+tool_id: search-external
+version: 1.0.0
+name: 外部公开检索
+description: 数据缺口降级统一入口。检索契约模式——call() 返回检索词+字段要求，Agent 用 WebSearch 执行后调 build_result() 封装标准结果包；每条结果强制 title/url/date，缺来源即剔除。仅作降级参考，不参与配置准入硬指标判定。
+executor_type: python
+entrypoint: src.search_external:SearchExternalTool
+input_schema: SearchExternalQuery
+output_schema: SearchExternalResult
+permission_scope:
+  - web:search
+network_policy:
+  mode: deny_by_default
+  allow:
+    - web_search_agent
+timeout_ms: 5000
+retry:
+  max_attempts: 1
+cache_policy:
+  enabled: false
+evidence_policy:
+  required: true
+  source_id: WEB
+audit_level: standard
+status: active
+maintainer: equity-agent
+data_freshness: on_demand

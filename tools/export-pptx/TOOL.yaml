@@ -1,0 +1,25 @@
+tool_id: export-pptx
+version: 1.0.0
+name: 候选池汇报 PPTX 生成
+description: 把候选池结构化数据（PoolRow）打包为保险资管风格汇报 PPTX（6 页：封面/范式与池概览/Top N 候选表/可视化/剔除留痕/风险提示），深蓝+金稳重配色，可选嵌入 chart-render 的 PNG。纯本地计算。
+executor_type: python
+entrypoint: src.export_pptx:ExportPptxTool
+input_schema: PptxQuery
+output_schema: PptxResult
+permission_scope:
+  - compute:local
+  - fs:write:outputs
+network_policy:
+  mode: deny_by_default
+timeout_ms: 30000
+retry:
+  max_attempts: 1
+cache_policy:
+  enabled: false
+evidence_policy:
+  required: true
+  source_id: LOCAL_CALC
+audit_level: standard
+status: active
+maintainer: equity-agent
+data_freshness: n/a

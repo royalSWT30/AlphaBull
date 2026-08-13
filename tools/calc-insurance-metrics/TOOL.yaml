@@ -1,0 +1,25 @@
+tool_id: calc-insurance-metrics
+version: 1.0.0
+name: 资金适配指标计算
+description: 纯本地计算：市值加权股息率、破净比例、红利覆盖率与覆盖等级判定（强覆盖/可覆盖/不足/数据不足）。不访问网络，事实来源见输入数据 evidence。
+executor_type: python
+entrypoint: src.calc_insurance_metrics:CalcInsuranceMetricsTool
+input_schema: CalcInsuranceMetricsQuery
+output_schema: CalcInsuranceMetricsResult
+permission_scope:
+  - compute:local
+network_policy:
+  mode: deny_by_default
+timeout_ms: 5000
+retry:
+  max_attempts: 1
+cache_policy:
+  enabled: false
+evidence_policy:
+  required: true
+  source_id: LOCAL_CALC
+  note: 证据透传原则——输入事实来源由上游工具 evidence 保证
+audit_level: standard
+status: active
+maintainer: equity-agent
+data_freshness: n/a
